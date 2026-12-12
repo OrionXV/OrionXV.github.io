@@ -48,6 +48,7 @@ description: "Education, research experience, skills, awards, and leadership."
 
 <h2 id="awards">Awards & competitions</h2>
 
+- **AMP Challenge 2026 (computational track):** Ninth place; oral presentation at NeurIPS 2026.
 - **Amazon ML Challenge 2023:** Winner.
 - **BindHack — Protein Affinity Hackathon:** Second place, Insilico Medicine, Abu Dhabi.
 - **Optiver — Trading at the Close:** Top 11% globally.
@@ -67,6 +68,7 @@ description: "Education, research experience, skills, awards, and leadership."
 - **Editor-in-Chief, SPE IIT(ISM) Students Chapter** · April 2022 – April 2023.
 - **Editor, Editorial Board, BHIS Bhopal** · May 2018 – July 2019.
 - **Environment Minister, Student’s Council, BHIS Bhopal** · May 2016 – July 2017.
+- **Youth Delegate, IRENA Youth Forum 2026.**
 
 <h2 id="languages">Languages</h2>
 
