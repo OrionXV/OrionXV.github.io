@@ -1,14 +1,14 @@
 ---
 title: About
 permalink: /
-description: "Syed Arsalaan Nadim. MSc student at MBZUAI working on graph diffusion models, molecule generation, and Bayesian optimization."
+description: "Syed Arsalaan Nadim. MSc student at MBZUAI working on graph world models, causal discovery, and Bayesian optimization."
 ---
 
 <p class="eyebrow">Statistics &amp; Data Science · MBZUAI</p>
 
 <p class="intro">I’m Arsalaan, an MSc student at MBZUAI. I work on causal discovery and causal representation learning, sequential decision-making, and agentic systems.</p>
 
-With Prof. Jian Kang, I work on **graph diffusion models** (molecular generation) and **causal discovery and causal representation learning** with Prof. Yan Gong. With Prof. Raúl Astudillo, I work on **Bayesian optimization and multi-objective black-box optimization**.
+With Prof. Jian Kang, I work on **graph world models**. With Prof. Yan Gong, I work on **causal discovery and causal representation learning**. With Prof. Raúl Astudillo, I work on **Bayesian optimization and multi-objective black-box optimization**.
 
 I was a Research Engineer Intern at GenBio AI and a Research Assistant at Aalto University, where I worked with Dr. Joongi Shin under the supervision of Prof. Antti Oulasvirta. Before MBZUAI, I worked in Technical Support & Research at ONGC Videsh. I studied Petroleum Engineering at IIT (ISM) Dhanbad.
 

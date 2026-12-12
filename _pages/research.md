@@ -15,9 +15,9 @@ description: "Research in sequential decision-making, causality, and agentic sys
 
 ## Current work
 
-### Graph diffusion & molecule generation
+### Graph world models
 
-With Prof. Jian Kang at MBZUAI, I work on graph diffusion models (molecular generation).
+With Prof. Jian Kang at MBZUAI, I work on graph world models.
 
 ### Bayesian optimization
 
